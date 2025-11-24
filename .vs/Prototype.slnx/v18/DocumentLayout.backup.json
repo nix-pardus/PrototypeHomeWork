@@ -1,0 +1,163 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Dart\\source\\repos\\Prototype\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{3BBD4F2E-2264-BD36-65C9-5FCE2E579B7B}|Prototype\\Prototype.csproj|c:\\users\\dart\\source\\repos\\prototype\\prototype\\rtfdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BBD4F2E-2264-BD36-65C9-5FCE2E579B7B}|Prototype\\Prototype.csproj|solutionrelative:prototype\\rtfdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BBD4F2E-2264-BD36-65C9-5FCE2E579B7B}|Prototype\\Prototype.csproj|c:\\users\\dart\\source\\repos\\prototype\\prototype\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BBD4F2E-2264-BD36-65C9-5FCE2E579B7B}|Prototype\\Prototype.csproj|solutionrelative:prototype\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BBD4F2E-2264-BD36-65C9-5FCE2E579B7B}|Prototype\\Prototype.csproj|c:\\users\\dart\\source\\repos\\prototype\\prototype\\pdfdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BBD4F2E-2264-BD36-65C9-5FCE2E579B7B}|Prototype\\Prototype.csproj|solutionrelative:prototype\\pdfdocument.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BBD4F2E-2264-BD36-65C9-5FCE2E579B7B}|Prototype\\Prototype.csproj|c:\\users\\dart\\source\\repos\\prototype\\prototype\\imycloneable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BBD4F2E-2264-BD36-65C9-5FCE2E579B7B}|Prototype\\Prototype.csproj|solutionrelative:prototype\\imycloneable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BBD4F2E-2264-BD36-65C9-5FCE2E579B7B}|Prototype\\Prototype.csproj|c:\\users\\dart\\source\\repos\\prototype\\prototype\\file.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BBD4F2E-2264-BD36-65C9-5FCE2E579B7B}|Prototype\\Prototype.csproj|solutionrelative:prototype\\file.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{3BBD4F2E-2264-BD36-65C9-5FCE2E579B7B}|Prototype\\Prototype.csproj|c:\\users\\dart\\source\\repos\\prototype\\prototype\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{3BBD4F2E-2264-BD36-65C9-5FCE2E579B7B}|Prototype\\Prototype.csproj|solutionrelative:prototype\\document.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C463673D-4FC7-AC59-13C8-CEB7D927CD3A}|Prototype.Tests\\Prototype.Tests.csproj|c:\\users\\dart\\source\\repos\\prototype\\prototype.tests\\filecloningtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C463673D-4FC7-AC59-13C8-CEB7D927CD3A}|Prototype.Tests\\Prototype.Tests.csproj|solutionrelative:prototype.tests\\filecloningtests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 602,
+          "SelectedChildIndex": 7,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "FileCloningTests.cs",
+              "DocumentMoniker": "C:\\Users\\Dart\\source\\repos\\Prototype\\Prototype.Tests\\FileCloningTests.cs",
+              "RelativeDocumentMoniker": "Prototype.Tests\\FileCloningTests.cs",
+              "ToolTip": "C:\\Users\\Dart\\source\\repos\\Prototype\\Prototype.Tests\\FileCloningTests.cs",
+              "RelativeToolTip": "Prototype.Tests\\FileCloningTests.cs",
+              "ViewState": "AgIAAIwAAAAAAAAAAAAcwKkAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-24T18:59:40.473Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "RtfDocument.cs",
+              "DocumentMoniker": "C:\\Users\\Dart\\source\\repos\\Prototype\\Prototype\\RtfDocument.cs",
+              "RelativeDocumentMoniker": "Prototype\\RtfDocument.cs",
+              "ToolTip": "C:\\Users\\Dart\\source\\repos\\Prototype\\Prototype\\RtfDocument.cs",
+              "RelativeToolTip": "Prototype\\RtfDocument.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAATAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:04:30.326Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PdfDocument.cs",
+              "DocumentMoniker": "C:\\Users\\Dart\\source\\repos\\Prototype\\Prototype\\PdfDocument.cs",
+              "RelativeDocumentMoniker": "Prototype\\PdfDocument.cs",
+              "ToolTip": "C:\\Users\\Dart\\source\\repos\\Prototype\\Prototype\\PdfDocument.cs",
+              "RelativeToolTip": "Prototype\\PdfDocument.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:04:00.179Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Document.cs",
+              "DocumentMoniker": "C:\\Users\\Dart\\source\\repos\\Prototype\\Prototype\\Document.cs",
+              "RelativeDocumentMoniker": "Prototype\\Document.cs",
+              "ToolTip": "C:\\Users\\Dart\\source\\repos\\Prototype\\Prototype\\Document.cs",
+              "RelativeToolTip": "Prototype\\Document.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAABaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:03:28.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "File.cs",
+              "DocumentMoniker": "C:\\Users\\Dart\\source\\repos\\Prototype\\Prototype\\File.cs",
+              "RelativeDocumentMoniker": "Prototype\\File.cs",
+              "ToolTip": "C:\\Users\\Dart\\source\\repos\\Prototype\\Prototype\\File.cs",
+              "RelativeToolTip": "Prototype\\File.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:02:50.435Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "IMyCloneable.cs",
+              "DocumentMoniker": "C:\\Users\\Dart\\source\\repos\\Prototype\\Prototype\\IMyCloneable.cs",
+              "RelativeDocumentMoniker": "Prototype\\IMyCloneable.cs",
+              "ToolTip": "C:\\Users\\Dart\\source\\repos\\Prototype\\Prototype\\IMyCloneable.cs",
+              "RelativeToolTip": "Prototype\\IMyCloneable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T21:01:57.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Dart\\source\\repos\\Prototype\\Prototype\\Program.cs",
+              "RelativeDocumentMoniker": "Prototype\\Program.cs",
+              "ToolTip": "C:\\Users\\Dart\\source\\repos\\Prototype\\Prototype\\Program.cs",
+              "RelativeToolTip": "Prototype\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEMAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-23T19:09:35.066Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
